@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sibichakkaravarthi P | Portfolio</title>
+    <meta name="description" content="Portfolio of Sibichakkaravarthi P - Full Stack & Cloud Developer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="has-3d-bg">
+    <!-- 3D Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <a href="#" class="logo">Portfolio<span class="accent-fullstack">.</span></a>
+            <div class="nav-links" id="nav-links">
+                <a href="#about" onclick="closeMenu()">About</a>
+                <a href="#skills" onclick="closeMenu()">Skills</a>
+                <a href="#experience" onclick="closeMenu()">Experience</a>
+                <a href="#projects" onclick="closeMenu()">Projects</a>
+                <a href="#contact" class="btn btn-outline" onclick="closeMenu()">Contact</a>
+            </div>
+            <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="greeting">Hello, I'm</p>
+                <h1 class="name">Sibichakkaravarthi P</h1>
+                <h2 class="role">
+                    <span class="role-fullstack">Full Stack Developer</span> & 
+                    <span class="role-cloud">Cloud Enthusiast</span>
+                </h2>
+                <p class="summary">
+                    I build scalable web applications and cloud solutions. Passionate about writing clean code and solving complex problems with modern technologies.
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="fullstackco.pdf" target="_blank" class="btn btn-fullstack">
+                        <i class="fas fa-download"></i> Full Stack Resume
+                    </a>
+                    <a href="Cloud_CV.pdf" target="_blank" class="btn btn-cloud">
+                        <i class="fas fa-download"></i> Cloud Resume
+                    </a>
+                </div>
+                
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/sibichakkaravarthi-p-067047375/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/sibichakkaravarthip" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:sibichakkaravarthi2004@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+919345124532" aria-label="Phone"><i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper glass-panel">
+                    <img src="sibi_enhanced.png" alt="Sibichakkaravarthi P">
+                    <div class="glow-effect"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="container glass-panel">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I am a dedicated Full Stack developer with a strong foundation in both frontend and backend technologies. I also possess practical knowledge of cloud platforms and operating systems, enabling me to build, deploy, and scale comprehensive digital solutions.</p>
+                    <p>My approach to development is to create intuitive, performant, and robust architectures across the entire stack, while leveraging cloud services for optimal delivery.</p>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card glass-card">
+                        <i class="fas fa-layer-group stat-icon accent-fullstack"></i>
+                        <h3>Full Stack</h3>
+                        <p>Frontend & Backend</p>
+                    </div>
+                    <div class="stat-card glass-card">
+                        <i class="fas fa-cloud stat-icon accent-cloud"></i>
+                        <h3>Cloud Ready</h3>
+                        <p>Architecture & Deployment</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            
+            <div class="skills-layout">
+                <!-- Full Stack Skills -->
+                <div class="skills-category glass-panel">
+                    <h3 class="category-title"><i class="fas fa-code"></i> Full Stack Development</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Java (Spring Boot)</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-fullstack" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>React.js</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-fullstack" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>HTML / CSS / JS</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-fullstack" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>MySQL</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar"><div class="skill-progress bg-fullstack" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cloud Skills -->
+                <div class="skills-category glass-panel">
+                    <h3 class="category-title"><i class="fas fa-server"></i> Cloud & OS</h3>
+                    <div class="skill-tags">
+                        <div class="skill-card glass-card" data-tilt data-tilt-glare data-tilt-max-glare="0.5">
+                            <i class="fab fa-aws icon-large" style="transform: translateZ(30px);"></i>
+                            <span style="transform: translateZ(20px);">Amazon Web Services (AWS)</span>
+                        </div>
+                        <div class="skill-card glass-card" data-tilt data-tilt-glare data-tilt-max-glare="0.5">
+                            <i class="fab fa-redhat icon-large" style="transform: translateZ(30px);"></i>
+                            <span style="transform: translateZ(20px);">Red Hat Linux</span>
+                        </div>
+                        <div class="skill-card glass-card" data-tilt data-tilt-glare data-tilt-max-glare="0.5">
+                            <i class="fas fa-database icon-large" style="transform: translateZ(30px);"></i>
+                            <span style="transform: translateZ(20px);">Database Management</span>
+                        </div>
+                        <div class="skill-card glass-card" data-tilt data-tilt-glare data-tilt-max-glare="0.5">
+                            <i class="fas fa-network-wired icon-large" style="transform: translateZ(30px);"></i>
+                            <span style="transform: translateZ(20px);">Networking & Security</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="timeline-grid">
+                
+                <div class="timeline-column glass-panel">
+                    <h2 class="section-title">Experience</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot bg-fullstack"></div>
+                            <div class="timeline-content">
+                                <h3>Java Full Stack Developer</h3>
+                                <h4>Besant Technology</h4>
+                                <span class="timeline-date"><i class="far fa-calendar-alt"></i> July 2025 - February 2026</span>
+                                <p>Chennai. Completed hands-on training in full stack development, focusing on Java, frontend technologies (React, JavaScript), and backend integration. Participated in building and debugging modules.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-column glass-panel">
+                    <h2 class="section-title">Education</h2>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-dot bg-cloud"></div>
+                            <div class="timeline-content">
+                                <h3>B.Sc. Computer Science</h3>
+                                <h4>Mary Matha College Of Arts and Science</h4>
+                                <span class="timeline-date"><i class="fas fa-graduation-cap"></i> Completed on 2025</span>
+                                <p>Theni, TamilNadu. GPA: 7 / 10</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot bg-cloud"></div>
+                            <div class="timeline-content">
+                                <h3>Certifications</h3>
+                                <h4>Full Stack & Cloud</h4>
+                                <ul class="cert-list">
+                                    <li><i class="fas fa-award"></i> IIT NASSCOM Certificate</li>
+                                    <li><i class="fab fa-aws"></i> AWS Cloud Practitioner Training</li>
+                                    <li><i class="fab fa-redhat"></i> Red Hat Linux (RHCSA) Training</li>
+                                    <li><i class="fas fa-code"></i> Java FullStack Developer — Besant Technology</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+        <div class="container">
+            <h2 class="section-title text-center">Featured Projects</h2>
+            <div class="projects-grid">
+
+                <div class="project-card glass-card" data-tilt data-tilt-glare data-tilt-max-glare="0.3">
+                    <div class="project-image" style="transform: translateZ(40px);">
+                        <i class="fas fa-cloud" style="color: var(--accent-cl);"></i>
+                    </div>
+                    <div class="project-content" style="transform: translateZ(20px);">
+                        <h3>Cloud Deployment Automation</h3>
+                        <p>Automated deployment scripts and infrastructure setup on AWS using modern DevOps practices. Managed server provisioning, load balancing, and secure networking configurations.</p>
+                        <div class="tech-stack">
+                            <span>AWS</span>
+                            <span>Red Hat Linux</span>
+                            <span>Bash</span>
+                            <span>Networking</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-tilt data-tilt-glare data-tilt-max-glare="0.3">
+                    <div class="project-image" style="transform: translateZ(40px);">
+                        <i class="fas fa-film" style="color: var(--accent-fs);"></i>
+                    </div>
+                    <div class="project-content" style="transform: translateZ(20px);">
+                        <h3>Film Rental Management System</h3>
+                        <p>Designed and built a robust SQL database for a film rental store. Wrote complex queries, views, and stored procedures to handle inventory tracking, customer rentals, and revenue reporting.</p>
+                        <div class="tech-stack">
+                            <span>SQL</span>
+                            <span>MySQL</span>
+                            <span>Database Design</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card glass-card" data-tilt data-tilt-glare data-tilt-max-glare="0.3">
+                    <div class="project-image" style="transform: translateZ(40px);">
+                        <i class="fas fa-notes-medical" style="color: var(--accent-pink);"></i>
+                    </div>
+                    <div class="project-content" style="transform: translateZ(20px);">
+                        <h3>Clinic Appointment Booking REST API</h3>
+                        <p>Developed a RESTful clinic appointment management system to manage patients, doctors, and appointment scheduling.</p>
+                        <div class="tech-stack">
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>MySQL</span>
+                            <span>REST APIs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-tilt data-tilt-glare data-tilt-max-glare="0.3">
+                    <div class="project-image" style="transform: translateZ(40px);">
+                        <i class="fas fa-user-graduate" style="color: var(--accent-fs);"></i>
+                    </div>
+                    <div class="project-content" style="transform: translateZ(20px);">
+                        <h3>Student Result Management REST API</h3>
+                        <p>A scalable REST API designed to manage student records, subject details, marks entry, and automated result generation with role-based access.</p>
+                        <div class="tech-stack">
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>MySQL</span>
+                            <span>REST APIs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-tilt data-tilt-glare data-tilt-max-glare="0.3">
+                    <div class="project-image" style="transform: translateZ(40px);">
+                        <i class="fas fa-hotel" style="color: var(--accent-purple);"></i>
+                    </div>
+                    <div class="project-content" style="transform: translateZ(20px);">
+                        <h3>Room Booking Web Application</h3>
+                        <p>Developed a Hotel Room Booking System web app enabling users to view, filter, and book rooms dynamically. Implemented booking form validation and local storage.</p>
+                        <div class="tech-stack">
+                            <span>React.js</span>
+                            <span>HTML5/CSS3</span>
+                            <span>JavaScript (ES6)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card glass-card" data-tilt data-tilt-glare data-tilt-max-glare="0.3">
+                    <div class="project-image" style="transform: translateZ(40px);">
+                        <i class="fas fa-music" style="color: var(--accent-cl);"></i>
+                    </div>
+                    <div class="project-content" style="transform: translateZ(20px);">
+                        <h3>Music Player Web Application</h3>
+                        <p>Built a low-latency music player with smooth audio playback, play/pause, next/previous track, progress bar, and volume controls.</p>
+                        <div class="tech-stack">
+                            <span>JavaScript</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="container glass-panel text-center contact-panel">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="contact-subtitle">Currently open to new opportunities. Let's connect and build something amazing together!</p>
+            
+            <div class="contact-info-grid">
+                <a href="mailto:sibichakkaravarthi2004@gmail.com" class="contact-card glass-card" data-tilt>
+                    <i class="fas fa-envelope" style="color: var(--accent-pink);"></i>
+                    <h3>Email</h3>
+                    <p>sibichakkaravarthi2004@gmail.com</p>
+                </a>
+                <a href="tel:+919345124532" class="contact-card glass-card" data-tilt>
+                    <i class="fas fa-phone-alt" style="color: var(--accent-fs);"></i>
+                    <h3>Phone</h3>
+                    <p>+91 93451 24532</p>
+                </a>
+                <a href="https://www.linkedin.com/in/sibichakkaravarthi-p-067047375/" target="_blank" class="contact-card glass-card" data-tilt>
+                    <i class="fab fa-linkedin" style="color: var(--accent-purple);"></i>
+                    <h3>LinkedIn</h3>
+                    <p>Connect with me</p>
+                </a>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Sibichakkaravarthi P. Built with <i class="fas fa-heart text-danger"></i></p>
+            <div class="footer-links">
+                <a href="fullstackco.pdf" target="_blank">Full Stack Resume</a>
+                <a href="Cloud_CV.pdf" target="_blank">Cloud Resume</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Hamburger menu toggle
+        function toggleMenu() {
+            const nav = document.getElementById('nav-links');
+            const btn = document.getElementById('hamburger');
+            nav.classList.toggle('open');
+            btn.classList.toggle('open');
+        }
+
+        function closeMenu() {
+            document.getElementById('nav-links').classList.remove('open');
+            document.getElementById('hamburger').classList.remove('open');
+        }
+
+        // Close menu if clicking outside
+        document.addEventListener('click', function(e) {
+            const nav = document.getElementById('nav-links');
+            const btn = document.getElementById('hamburger');
+            if (!nav.contains(e.target) && !btn.contains(e.target)) {
+                nav.classList.remove('open');
+                btn.classList.remove('open');
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple Intersection Observer for scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.glass-panel, .timeline-item').forEach(el => {
+            el.classList.add('fade-in');
+            observer.observe(el);
+        });
+    </script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script>
+        // Three.js 3D Animated Background
+        const canvas = document.querySelector('#bg-canvas');
+        const scene = new THREE.Scene();
+
+        // Add soft fog for depth
+        scene.fog = new THREE.FogExp2(0x0a0a14, 0.001);
+
+        const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+        const renderer = new THREE.WebGLRenderer({
+            canvas: canvas,
+            alpha: true,
+            antialias: true
+        });
+
+        renderer.setPixelRatio(window.devicePixelRatio);
+        renderer.setSize(window.innerWidth, window.innerHeight);
+
+        camera.position.setZ(30);
+
+        // Create 3D particles (Torus knots and spheres)
+        const particlesGeometry = new THREE.BufferGeometry();
+        const particlesCount = 300;
+        
+        const posArray = new Float32Array(particlesCount * 3);
+        const colorsArray = new Float32Array(particlesCount * 3);
+
+        const color1 = new THREE.Color(0x00f0ff); // Cyan
+        const color2 = new THREE.Color(0xff007f); // Pink
+        const color3 = new THREE.Color(0x8a2be2); // Purple
+        const color4 = new THREE.Color(0xff6b00); // Orange
+
+        for(let i = 0; i < particlesCount * 3; i+=3) {
+            // Spread particles over a large volume
+            posArray[i] = (Math.random() - 0.5) * 150;
+            posArray[i+1] = (Math.random() - 0.5) * 150;
+            posArray[i+2] = (Math.random() - 0.5) * 100 - 20;
+
+            // Randomly assign one of the 4 colors
+            const randColor = Math.random();
+            let selectedColor;
+            if (randColor < 0.25) selectedColor = color1;
+            else if (randColor < 0.5) selectedColor = color2;
+            else if (randColor < 0.75) selectedColor = color3;
+            else selectedColor = color4;
+
+            colorsArray[i] = selectedColor.r;
+            colorsArray[i+1] = selectedColor.g;
+            colorsArray[i+2] = selectedColor.b;
+        }
+
+        particlesGeometry.setAttribute('position', new THREE.BufferAttribute(posArray, 3));
+        particlesGeometry.setAttribute('color', new THREE.BufferAttribute(colorsArray, 3));
+
+        // Create custom material for glowing particles
+        const particlesMaterial = new THREE.PointsMaterial({
+            size: 0.8,
+            vertexColors: true,
+            transparent: true,
+            opacity: 0.8,
+            blending: THREE.AdditiveBlending
+        });
+
+        // The particle mesh
+        const particlesMesh = new THREE.Points(particlesGeometry, particlesMaterial);
+        scene.add(particlesMesh);
+
+        // Add some floating giant faint shapes for abstract background
+        const bigGeom = new THREE.TorusKnotGeometry(10, 3, 100, 16);
+        const bigMat = new THREE.MeshBasicMaterial({ 
+            color: 0x8a2be2, 
+            wireframe: true, 
+            transparent: true, 
+            opacity: 0.05 
+        });
+        const bigMesh = new THREE.Mesh(bigGeom, bigMat);
+        bigMesh.position.set(-20, 10, -30);
+        scene.add(bigMesh);
+
+        const bigGeom2 = new THREE.IcosahedronGeometry(15, 1);
+        const bigMat2 = new THREE.MeshBasicMaterial({ 
+            color: 0x00f0ff, 
+            wireframe: true, 
+            transparent: true, 
+            opacity: 0.03 
+        });
+        const bigMesh2 = new THREE.Mesh(bigGeom2, bigMat2);
+        bigMesh2.position.set(25, -15, -40);
+        scene.add(bigMesh2);
+
+        // Animation Loop
+        let mouseX = 0;
+        let mouseY = 0;
+
+        document.addEventListener('mousemove', (event) => {
+            mouseX = (event.clientX / window.innerWidth) * 2 - 1;
+            mouseY = -(event.clientY / window.innerHeight) * 2 + 1;
+        });
+
+        function animate() {
+            requestAnimationFrame(animate);
+
+            // Slowly rotate particles
+            particlesMesh.rotation.y += 0.001;
+            particlesMesh.rotation.x += 0.0005;
+
+            // Slowly rotate background shapes
+            bigMesh.rotation.x += 0.002;
+            bigMesh.rotation.y += 0.003;
+            
+            bigMesh2.rotation.x -= 0.001;
+            bigMesh2.rotation.y -= 0.002;
+
+            // Subtle camera movement based on mouse
+            camera.position.x += (mouseX * 5 - camera.position.x) * 0.05;
+            camera.position.y += (mouseY * 5 - camera.position.y) * 0.05;
+            camera.lookAt(scene.position);
+
+            renderer.render(scene, camera);
+        }
+
+        animate();
+
+        // Responsive resize handling
+        window.addEventListener('resize', () => {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        });
+    </script>
+</body>
+</html>
